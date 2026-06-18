@@ -43,3 +43,11 @@ for the year 2024.
 
 ## Dashboard Preview
 ![Dashboard](dashboard_preview.png)
+
+## 👤 Author
+
+**[Sifiso Mngomezulu]**
+📧 [mngomezulusifiso07@gmail.com]
+🔗 [www.linkedin.com/in/sifiso-mngomezulu-774956417]
+💼 [https://datascienceportfol.io/mngomezulusifiso07]
+
